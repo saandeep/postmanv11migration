@@ -1,0 +1,33 @@
+{
+	"info": {
+		"_postman_id": "e0374b69-dba2-4f54-901d-ad50645f2b9c",
+		"name": "Another Test Collection",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_uid": "27254826-e0374b69-dba2-4f54-901d-ad50645f2b9c"
+	},
+	"item": [
+		{
+			"name": "Test Request",
+			"id": "24b5091f-5271-49ff-b6f6-1ae95147c36a",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://postman-echo.com/get",
+					"protocol": "https",
+					"host": [
+						"postman-echo",
+						"com"
+					],
+					"path": [
+						"get"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
